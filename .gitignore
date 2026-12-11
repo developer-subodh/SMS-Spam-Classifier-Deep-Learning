@@ -1,0 +1,28 @@
+# Virtual Environment
+venv/
+.venv/
+
+# Python Cache
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Dataset
+data/raw/*
+data/processed/*
+!data/README.md
+
+# Trained Models
+saved_models/*
+!saved_models/.gitkeep
+
+# Environment Variables
+.env
+
+# IDE
+.vscode/
+
+# Logs
+*.log
